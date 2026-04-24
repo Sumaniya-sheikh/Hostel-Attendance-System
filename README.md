@@ -1,6 +1,6 @@
 Hostel-Attendance-System
 
-Description
+## Description
 This is a Java Maven project developed using Apache NetBeans.  
 It is used to manage hostel attendance and student records.
 
